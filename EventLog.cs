@@ -1,23 +1,19 @@
+using System.Collections;
+using System.Collections.Generic;
+
 namespace Practice10 {
 	public class EventLog<T> : IEnumerable<T> where T : Event {
 		private List<T> _events = new List<T>();
-		public IEnumerator<T> GetEnumerator() {
-            foreach (var character in _characters) {
-				yield return character;
-        	}
-        }
+		public void Add(T e) => _events.Add(e);
 
-        IEnumerator IEnumerable.GetEnumerator() 
-        {
-            return GetEnumerator();
-        }
-		
-		public IEnumerable<Event> GetEventByType(Type type) {
-			var events = new List<Event>();
+		public IEnumerator<T> GetEnumerator() {
+			foreach (var e in _events) yield return e;
+		}
+		IEnumerator IEnumerable.GetEnumerator() => GetEnumerator();
+
+		public IEnumerable<T> GetEventByType(EventType t) {
 			foreach (var e in _events) {
-				if (e.Type == type) {
-					yield return e;
-				}
+				if (e.Type == t) yield return e;
 			}
 		}
 	}

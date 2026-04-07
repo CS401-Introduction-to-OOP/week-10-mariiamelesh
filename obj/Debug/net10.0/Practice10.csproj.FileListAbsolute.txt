@@ -3,3 +3,13 @@ C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.Assembl
 C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.AssemblyInfo.cs
 C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.csproj.CoreCompileInputs.cache
 C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.sourcelink.json
+C:\Users\Admin\Desktop\week-10-mariiamelesh\bin\Debug\net10.0\Practice10.exe
+C:\Users\Admin\Desktop\week-10-mariiamelesh\bin\Debug\net10.0\Practice10.deps.json
+C:\Users\Admin\Desktop\week-10-mariiamelesh\bin\Debug\net10.0\Practice10.runtimeconfig.json
+C:\Users\Admin\Desktop\week-10-mariiamelesh\bin\Debug\net10.0\Practice10.dll
+C:\Users\Admin\Desktop\week-10-mariiamelesh\bin\Debug\net10.0\Practice10.pdb
+C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.dll
+C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\refint\Practice10.dll
+C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.pdb
+C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\Practice10.genruntimeconfig.cache
+C:\Users\Admin\Desktop\week-10-mariiamelesh\obj\Debug\net10.0\ref\Practice10.dll
