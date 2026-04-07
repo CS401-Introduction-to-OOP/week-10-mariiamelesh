@@ -12,8 +12,9 @@ namespace Practice10 {
         IEnumerator IEnumerable.GetEnumerator() => GetEnumerator();
 
         public IEnumerable<T> GetActiveCharacters() {
-            foreach (var c in _characters) {
-                if (c.CurrentState != State.Dead) yield return c;
+			var activeCharacters = _characters.Where(c => c.CurrentState != State.Dead).ToList();
+            foreach (var c in activeCharacters) {
+                yield return c;
             }
         }
 

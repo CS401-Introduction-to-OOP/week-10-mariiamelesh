@@ -16,5 +16,12 @@ namespace Practice10 {
 				if (e.Type == t) yield return e;
 			}
 		}
+		public void ShowSortedEvents() {
+			var sorted = _events.OrderByDescending(e => e.Turn);
+			
+			foreach (var e in sorted) {
+				Console.WriteLine($"Turn {e.Turn}: {e.Desc}");
+			}
+		}
 	}
 }

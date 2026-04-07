@@ -18,6 +18,7 @@ namespace Practice10 {
                 Console.WriteLine("3. Names only");
                 Console.WriteLine("4. Events by type");
                 Console.WriteLine("5. All events");
+				Console.WriteLine("6. Sort events");
                 Console.WriteLine("0. Exit");
                 
                 var input = Console.ReadLine();
@@ -46,7 +47,11 @@ namespace Practice10 {
                     foreach (var e in _events)
                         Console.WriteLine($"{e.Turn}: {e.Desc} ({e.Type})");
                 }
-            }
-        }
-    }
+				else if (input == "6") {
+                    Console.WriteLine("\n--- Latest Events First ---");
+					_events.ShowSortedEvents();
+				}
+			}
+		}
+	}
 }
